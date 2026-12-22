@@ -16,7 +16,7 @@ dev = [
 	"commitizen==4.21.0",
 	"ruff==0.17.8",
 	"pytest==9.1.1",
-	"httpx==0.28.1",
+	"httpx==0.29.0",
 ]
 
 [tool.ruff]
