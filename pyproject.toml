@@ -15,7 +15,7 @@ dev = [
 	"pre-commit==4.7.0",
 	"commitizen==4.21.0",
 	"ruff==0.17.8",
-	"pytest==9.1.1",
+	"pytest==9.2.0",
 	"httpx==0.29.0",
 ]
 
